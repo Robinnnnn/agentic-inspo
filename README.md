@@ -1,0 +1,15 @@
+# Agentic inspo
+
+A field notebook of things people make with creative tools. Each entry follows a few original works back to their makers, records how they were made, and suggests something to try.
+
+## Index
+
+| Collected | Field notes | Start here |
+| --- | --- | --- |
+| 2026-12-12 | [Astra 6.3, Midjourney V9 and the leap from image to scene](2026/2026-12-12-astra-6.3.md) | [Orbit a character](https://play.binal.pub/sentinel/) · [Move the sun](https://cloud-lab-lovis.vercel.app/) |
+
+## Adding a find
+
+Use the date you found it. Add related work to the same note or start a new `YYYY/YYYY-MM-DD-topic.md` file and link it above. Give the creator credit, link the original post and any working demo, then name one detail worth borrowing. Separate what you tried from what the creator reported. Follow good ideas across disciplines.
+
+Artwork stays with its creators. The links lead to their original posts, some of which may require an X account.
