@@ -6,6 +6,7 @@ A field notebook of things people make with creative tools. Each entry follows a
 
 | Collected | Field notes | Start here |
 | --- | --- | --- |
+| 2026-12-13 | [A thousand shaders, one ripple at a time](2026/2026-12-13-shaders.md) | [@gokayfem’s reel](https://x.com/gokayfem/status/2132155118778757339) · [Animated studies](https://github.com/gokayfem/glsl-studies#collections) |
 | 2026-12-13 | [Following light through a flight simulator](2026/2026-12-13-flight.md) | [Felix Yang’s 14 frames](https://x.com/gofelixpy/status/2131688509824217581) |
 | 2026-12-12 | [Astra 6.3, Midjourney V9 and the leap from image to scene](2026/2026-12-12-astra-6.3.md) | [Orbit a character](https://play.binal.pub/sentinel/) · [Move the sun](https://cloud-lab-lovis.vercel.app/) |
 
