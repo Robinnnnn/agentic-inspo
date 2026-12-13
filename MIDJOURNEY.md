@@ -7,6 +7,7 @@
 Collected December 13, 2026 · V9
 
 ### Lloyd Creates — a film look for a set of portraits
+<!-- inspo: 2026-12-13 | style-consistency,cinematography | midjourney,magnific,seedream | Creator workflow and settings | Blend style references for a portrait series and compare framing before and after each edit. -->
 
 [Film blend and workflow](https://x.com/lloydcreates/status/2132148377571701188) · [Before and after](https://x.com/lloydcreates/status/2132148381027832262)
 
@@ -21,6 +22,7 @@ Lloyd published this blend with personalization (`--p`) enabled.
 Lloyd uses Midjourney for the initial mood, groups the shots in Magnific Spaces and connects the group to a list. Each shot gets its own direction in Magnific One or Seedream 5.5 before a final Magnific upscale. The comparison is useful for judging how much of the framing was already there in the first pass.
 
 ### Hewar — audition a style on different subjects
+<!-- inspo: 2026-12-13 | style-consistency,composition | midjourney | Creator guide and images | Compare style reference weights across subjects in a contact sheet while holding palette and aspect ratio fixed. -->
 
 [V9 guide, especially sections 3 and 7](https://x.com/hewarsaber/status/2131796799195074707) · [Painted skies and flowers](https://x.com/hewarsaber/status/2131027649707307323) · [Halcyon](https://x.com/hewarsaber/status/2131135677723275757)
 
