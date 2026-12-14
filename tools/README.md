@@ -2,7 +2,7 @@
 
 # Browse by tool
 
-- [astra](astra.md) (13)
+- [astra](astra.md) (14)
 - [blender](blender.md) (4)
 - [codex](codex.md) (2)
 - [cpp](cpp.md) (1)
@@ -12,7 +12,7 @@
 - [magnific](magnific.md) (1)
 - [midjourney](midjourney.md) (11)
 - [moderngl](moderngl.md) (1)
-- [python](python.md) (1)
+- [python](python.md) (2)
 - [seedream](seedream.md) (1)
 - [threejs](threejs.md) (4)
 - [tripo](tripo.md) (2)

@@ -6,6 +6,7 @@
 
 - [Following light through a flight simulator](../2026/2026-12-13-flight.md#following-light-through-a-flight-simulator) — Compare the same surfaces at four times of day to separate direct sunlight from reflected light. (2026-12-13)
 - [A thousand shaders, one ripple at a time](../2026/2026-12-13-shaders.md#a-thousand-shaders-one-ripple-at-a-time) — Reveal transparent ripples by watching a fixed grid or leaf veins bend beneath them. (2026-12-13)
+- [How many sounds does one object make?](../2026/2026-12-13-sound.md#how-many-sounds-does-one-object-make) — Give a sustained action and its release separate cues, then check whether a listener can tell them apart without the picture. (2026-12-13)
 - [3. Preserve the original frame](../2026/2026-12-12-astra-6.3.md#3-preserve-the-original-frame) — Move the camera across depth layers with traffic hidden to catch gaps behind buildings. (2026-12-12)
 - [Watershed — four references, eight aerial shots](../2026/2026-12-12-astra-6.3.md#watershed--four-references-eight-aerial-shots) — Fix the landscape seed and track nearby branches against the far bank to check parallax across shots. (2026-12-12)
 - [A forest drive — one prompt, two time budgets](../2026/2026-12-12-astra-6.3.md#a-forest-drive--one-prompt-two-time-budgets) — Follow a tree shadow across the dashboard and road to check when the lens flare disappears. (2026-12-12)

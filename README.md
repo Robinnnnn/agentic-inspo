@@ -23,6 +23,7 @@ Search returns five ideas by default, ranked by matching words across tags, head
 
 | Collected | Field notes | Start here |
 | --- | --- | --- |
+| 2026-12-13 | [How many sounds does one object make?](2026/2026-12-13-sound.md) | [Kevin Ngo’s Python sound effects reel](https://x.com/kevin_t_ngo/status/2132249293318992242) |
 | 2026-12-13 | [Midjourney · Building a style across a series](MIDJOURNEY.md#building-a-style-across-a-series) | [Lloyd’s film blend](https://x.com/lloydcreates/status/2132148377571701188) · [Hewar’s V9 guide](https://x.com/hewarsaber/status/2131796799195074707) |
 | 2026-12-13 | [A thousand shaders, one ripple at a time](2026/2026-12-13-shaders.md) | [@gokayfem’s reel](https://x.com/gokayfem/status/2132155118778757339) · [Animated studies](https://github.com/gokayfem/glsl-studies#collections) |
 | 2026-12-13 | [Following light through a flight simulator](2026/2026-12-13-flight.md) | [Felix Yang’s 14 frames](https://x.com/gofelixpy/status/2131688509824217581) |

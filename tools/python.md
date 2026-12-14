@@ -4,4 +4,5 @@
 
 # python
 
+- [How many sounds does one object make?](../2026/2026-12-13-sound.md#how-many-sounds-does-one-object-make) — Give a sustained action and its release separate cues, then check whether a listener can tell them apart without the picture. (2026-12-13)
 - [Watershed — four references, eight aerial shots](../2026/2026-12-12-astra-6.3.md#watershed--four-references-eight-aerial-shots) — Fix the landscape seed and track nearby branches against the far bank to check parallax across shots. (2026-12-12)

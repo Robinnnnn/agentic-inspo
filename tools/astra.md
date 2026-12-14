@@ -6,6 +6,7 @@
 
 - [Following light through a flight simulator](../2026/2026-12-13-flight.md#following-light-through-a-flight-simulator) — Compare the same surfaces at four times of day to separate direct sunlight from reflected light. (2026-12-13)
 - [A thousand shaders, one ripple at a time](../2026/2026-12-13-shaders.md#a-thousand-shaders-one-ripple-at-a-time) — Reveal transparent ripples by watching a fixed grid or leaf veins bend beneath them. (2026-12-13)
+- [How many sounds does one object make?](../2026/2026-12-13-sound.md#how-many-sounds-does-one-object-make) — Give a sustained action and its release separate cues, then check whether a listener can tell them apart without the picture. (2026-12-13)
 - [Astra 6.3, Midjourney V9 and the leap from image to scene](../2026/2026-12-12-astra-6.3.md#astra-63-midjourney-v9-and-the-leap-from-image-to-scene) — Orbit Sentinel and move the sun in Cloud Lab to see what changes beyond the original frame. (2026-12-12)
 - [1. Give the model the missing angles](../2026/2026-12-12-astra-6.3.md#1-give-the-model-the-missing-angles) — Supply multiple views of the subject and check the rear silhouette before polishing the front. (2026-12-12)
 - [2. Compare the reference and render in one frame](../2026/2026-12-12-astra-6.3.md#2-compare-the-reference-and-render-in-one-frame) — Lock the lens and horizon, then wipe between reference and render to catch changes in scale. (2026-12-12)

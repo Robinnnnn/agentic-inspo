@@ -5,6 +5,7 @@
 # lighting
 
 - [Following light through a flight simulator](../2026/2026-12-13-flight.md#following-light-through-a-flight-simulator) — Compare the same surfaces at four times of day to separate direct sunlight from reflected light. (2026-12-13)
+- [A fireplace under a record](../2026/2026-12-13-sound.md#a-fireplace-under-a-record) — Test ignition, steady crackle and dying embers under a quiet vocal, then reverse the fire switch halfway through the fade. (2026-12-13)
 - [Astra 6.3, Midjourney V9 and the leap from image to scene](../2026/2026-12-12-astra-6.3.md#astra-63-midjourney-v9-and-the-leap-from-image-to-scene) — Orbit Sentinel and move the sun in Cloud Lab to see what changes beyond the original frame. (2026-12-12)
 - [V9 as a visual reference tool](../2026/2026-12-12-astra-6.3.md#v9-as-a-visual-reference-tool) — Use a familiar object to establish scale and inspect materials where light meets shadow. (2026-12-12)
 - [The thread that started the collection](../2026/2026-12-12-astra-6.3.md#the-thread-that-started-the-collection) — Borrow Cloud Lab’s separate views of direct light, indirect light and visibility to debug reflections and leaking shadows. (2026-12-12)
